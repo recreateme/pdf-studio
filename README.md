@@ -70,6 +70,7 @@ pdf_studio/
 │   └── web/             # 网页转 PDF
 ├── scripts/             # ensure_deps、pack_smoke 等
 ├── tests/               # 单元 / 集成 / UI smoke
+├── docs/                # 技术文档（栈 / 架构 / 路线 / 打包）
 ```
 
 ---
@@ -117,13 +118,29 @@ python scripts/pack_smoke.py
 
 ## 📖 文档
 
+**技术文档目录（推荐从这里读起）**：[docs/README.md](docs/README.md)
+
+| 文档 | 说明 |
+|------|------|
+| [docs/技术栈.md](docs/技术栈.md) | 选型、版本、许可证 |
+| [docs/架构与开发说明.md](docs/架构与开发说明.md) | 分层、导航、如何加页面 |
+| [docs/开发知识地图.md](docs/开发知识地图.md) | 从 UI 到 core 的路径与术语 |
+| [docs/接口约定.md](docs/接口约定.md) | Worker / core / 配置契约 |
+| [docs/产品模块与进阶路线.md](docs/产品模块与进阶路线.md) | 已实现 vs 规划、版本路线 |
+| [docs/打包部署说明.md](docs/打包部署说明.md) | PyInstaller 与冒烟 |
+| [docs/验收清单.md](docs/验收清单.md) | 发版勾选 |
+
+用户向与历史稿：
+
 - [使用说明](使用说明.md)
-- [技术说明](技术说明.md)
+- [技术说明](技术说明.md)（汇总稿；与 docs 冲突时以 docs 为准）
 - [发布冒烟清单](发布冒烟清单.md)
 
 ---
 
 ## 🔧 技术栈
+
+摘要见下；完整说明见 [docs/技术栈.md](docs/技术栈.md)。
 
 - **GUI**：PyQt6 + PyQt6-Fluent-Widgets（Fluent Design，含全局补充样式）
 - **PDF**：PyMuPDF · pypdf · cryptography
